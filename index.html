@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NS Beauty Care - Your local Bangalore salon for gorgeous hair styling, custom makeovers, and detailed bridal mehendi. Book a slot today.">
+    <title>NS Beauty Care | Hair Styling & Bridal Mehendi Salon</title>
+    <!-- Favicon / Browser Tab Logo -->
+    <link rel="icon" type="image/png" href="logo.png">
+    
+    <!-- Open Graph / WhatsApp Sharing Preview Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="NS Beauty Care | Hair Styling & Bridal Mehendi Salon">
+    <meta property="og:description" content="Your cozy Bangalore salon for gorgeous hair styling, glowing facials, and intricate bridal mehendi. Book a slot today!">
+    <meta property="og:image" content="logo.png"> <!-- Resolves to the logo image in previews -->
+    <!-- Google Fonts: Montserrat (body), Playfair Display (headings), Great Vibes (script accent) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome v6.4.0 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="header">
+        <div class="header-container container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="NS Beauty Care Logo" class="logo-img">
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#services" class="nav-link">Our Services</a></li>
+                    <li><a href="#gallery" class="nav-link">Our Work</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#booking" class="nav-link">Book Online</a></li>
+                    <li><a href="#contact" class="nav-link">Find Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:8095523887" class="btn btn-outline call-btn" id="call-now-btn">
+                    <i class="fa-solid fa-phone"></i> <span>Call: 80955 23887</span>
+                </a>
+                <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-slideshow" id="hero-slideshow">
+                <!-- Slideshow handled dynamically in script.js -->
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Welcome to NS Beauty Care</span>
+                    <h1 class="hero-title">Beautiful hair styling & intricate bridal mehendi.</h1>
+                    <p class="hero-description">We're a cozy Bangalore salon dedicated to making you look and feel your absolute best. Whether it's your wedding day or just a well-deserved self-care weekend, we've got you covered.</p>
+                    <div class="hero-actions-group">
+                        <a href="#booking" class="btn btn-primary" id="hero-primary-cta">Book a Spot</a>
+                        <a href="#gallery" class="btn btn-secondary" id="hero-secondary-cta">See Our Work</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Grid Section -->
+        <section id="services" class="services-section section-padding">
+            <div class="ambient-glow glow-top-left"></div>
+            <div class="ambient-glow glow-bottom-right"></div>
+            
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">What we do best</span>
+                    <h2 class="section-title">Our Salon Services</h2>
+                    <p class="section-desc">We use premium products and personalized techniques to make sure you leave our salon with a huge smile.</p>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1: Threading & Eyebrows -->
+                    <div class="service-card card-hover reveal" id="service-threading">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <h3 class="service-title">Threading & Eyebrows</h3>
+                        <p class="service-text">Accentuate your eyes and facial features with our precise, gentle threading techniques for a clean look.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check gold-text"></i> Eyebrow Threading (Precision shaping)</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Upper Lip & Chin Threading</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Forehead Threading</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Full Face Threading (Smooth finish)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2: Facials & Skin Care -->
+                    <div class="service-card card-hover reveal" id="service-facials">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-spa"></i>
+                        </div>
+                        <h3 class="service-title">Facials & Cleanups</h3>
+                        <p class="service-text">Nourish your skin and reveal a healthy, radiant glow with customized skin therapies and herbal cleanups.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check gold-text"></i> Herbal Glow Cleanup (Fresh skin refresh)</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Tan-Removal Cleanup (D-Tan glow)</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Classic Fruit Facial (Organic radiance)</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Luxury Gold Facial (Special events glow)</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Advanced Hydrating Facial (Moisture lock)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3: Haircutting & Styling -->
+                    <div class="service-card card-hover reveal" id="service-haircutting">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-scissors"></i>
+                        </div>
+                        <h3 class="service-title">Haircutting & Styling</h3>
+                        <p class="service-text">Transform your look with expert cuts, custom styling, coloring, and intensive nourishing treatments.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check gold-text"></i> Precision cuts & quick trims</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Nourishing hair spas & deep conditioning</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Hair Smoothening & Keratin treatments</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Party styling (Blow-dry & curls)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 4: Mehendi Art -->
+                    <div class="service-card card-hover reveal" id="service-mehendi">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-hands"></i>
+                        </div>
+                        <h3 class="service-title">Mehendi Art (Henna)</h3>
+                        <p class="service-text">Incredibly neat, hand-drawn henna patterns. We use 100% organic, skin-safe mehendi for rich, dark stains.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check gold-text"></i> Royal Bridal Mehendi (Full-arm detailed)</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Traditional Arabic Mehendi (Vines & motifs)</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Baby Shower Mehendi (Custom storytelling)</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Festive Mehendi (Quick event henna)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 5: Other Grooming & Makeovers -->
+                    <div class="service-card card-hover reveal" id="service-grooming">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3 class="service-title">Grooming & Makeovers</h3>
+                        <p class="service-text">Flawless makeup, neat saree pleating, and smooth skin treatments for weddings, festivals, and parties.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check gold-text"></i> Classic Saree Draping (Neat draping style)</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Honey & Rica Waxing (Arms, Legs, Underarms)</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Bridal & Party Makeups (All-day wear)</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Complete groom prep package</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Proof Gallery Section -->
+        <section id="gallery" class="gallery-section section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Real photos from our salon</span>
+                    <h2 class="section-title">Our Work & Gallery</h2>
+                    <p class="section-desc">No stock photos here! Take a look at the actual designs, hairstyles, and makeovers we've done for our lovely clients.</p>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="gallery-filters reveal" id="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">All Work</button>
+                    <button class="filter-btn" data-filter="mehendi">Mehendi Designs</button>
+                    <button class="filter-btn" data-filter="styling">Hair & Styling</button>
+                </div>
+
+                <div class="gallery-grid-wrapper reveal">
+                    <div class="gallery-grid" id="gallery-grid">
+                        <!-- Loaded dynamically via script.js -->
+                    </div>
+                </div>
+
+                <div class="gallery-actions text-center reveal">
+                    <button id="load-more-btn" class="btn btn-outline">Load More Photos</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Happy Clients</span>
+                    <h2 class="section-title">What people are saying</h2>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1: Haircut -->
+                    <div class="testimonial-card card-hover reveal">
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-quote">"Honestly, the best haircut I've had in Bangalore! The stylist really took the time to listen to what I wanted and didn't cut it too short. The hair spa felt so relaxing, and my hair feels incredibly soft now. Highly recommend!"</p>
+                        <div class="client-info">
+                            <div class="client-avatar">
+                                <i class="fa-solid fa-circle-user"></i>
+                            </div>
+                            <div>
+                                <h4 class="client-name">Sarah Mathew</h4>
+                                <span class="client-service">Precision Haircut & Spa</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2: Bridal Mehendi -->
+                    <div class="testimonial-card card-hover reveal">
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-quote">"Stunning bridal mehendi! The details were so neat and the color stain was incredibly dark and lasted for almost 2 weeks. Everyone at the wedding kept asking me where I got it done. Thank you for making my big day so special!"</p>
+                        <div class="client-info">
+                            <div class="client-avatar">
+                                <i class="fa-solid fa-circle-user"></i>
+                            </div>
+                            <div>
+                                <h4 class="client-name">Priya Rao</h4>
+                                <span class="client-service">Bridal Mehendi Client</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Form & WhatsApp Integration Section -->
+        <section id="booking" class="booking-section section-padding">
+            <div class="ambient-glow glow-center-right"></div>
+            
+            <div class="container">
+                <div class="booking-wrapper reveal">
+                    <div class="booking-info-panel">
+                        <span class="panel-subtitle">Ready to visit?</span>
+                        <h2 class="panel-title">Let's find you a slot!</h2>
+                        <p class="panel-desc">Fill out this quick form, and we'll instantly check our schedule and confirm your appointment directly on WhatsApp.</p>
+                        <div class="appointment-features">
+                            <div class="feature-item">
+                                <i class="fa-solid fa-reply gold-text"></i>
+                                <div>
+                                    <h5>Fast Confirmation</h5>
+                                    <p>We'll message you back within 15-30 minutes.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fa-solid fa-heart gold-text"></i>
+                                <div>
+                                    <h5>Cozy Experience</h5>
+                                    <p>Quiet, relaxing space with individualized attention.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-form-panel">
+                        <form id="appointment-form" class="booking-form" novalidate>
+                            <h3 class="form-title">Book an Appointment</h3>
+                            
+                            <div class="form-group">
+                                <label for="booking-name" class="form-label">Your Full Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="booking-name" class="form-input" placeholder="e.g. Anjali Sharma" required>
+                                </div>
+                                <span class="error-msg" id="name-error">Please enter your name (letters only)</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="booking-phone" class="form-label">Phone Number</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-phone input-icon"></i>
+                                    <input type="tel" id="booking-phone" class="form-input" placeholder="e.g. 98765 43210" maxlength="12" required>
+                                </div>
+                                <span class="error-msg" id="phone-error">Please enter a valid 10-digit mobile number</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="booking-service" class="form-label">Choose a Service</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-hand-sparkles input-icon"></i>
+                                    <select id="booking-service" class="form-input" required>
+                                        <option value="" disabled selected>Click to select...</option>
+                                        <option value="Threading & Eyebrows">Threading & Eyebrows</option>
+                                        <option value="Facials & Cleanups">Facials & Cleanups</option>
+                                        <option value="Haircutting & Styling">Haircutting & Styling</option>
+                                        <option value="Mehendi Art (Henna)">Mehendi Art (Henna)</option>
+                                        <option value="Saree Draping & Waxing">Saree Draping & Waxing</option>
+                                        <option value="Bridal & Party Makeups">Bridal & Party Makeups</option>
+                                    </select>
+                                </div>
+                                <span class="error-msg" id="service-error">Please choose a service from the list</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="booking-date" class="form-label">Preferred Date</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-calendar-days input-icon"></i>
+                                    <input type="date" id="booking-date" class="form-input" required>
+                                </div>
+                                <span class="error-msg" id="date-error">Please choose today or a future date</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block submit-btn" id="submit-booking-btn">
+                                <i class="fa-brands fa-whatsapp"></i> Confirm on WhatsApp
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Info & Interactive Map Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Say hello</span>
+                    <h2 class="section-title">Where to find us</h2>
+                    <div class="accent-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left: Contact Info -->
+                    <div class="contact-info-column reveal">
+                        <div class="contact-detail-card card-hover">
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Our Address</h4>
+                                <p>#20, 1st Cross, 1st Main, Ramappa Layout, Hemmigepura Main Road, Kodipalya, Kengeri, Bangalore - 560060</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-card card-hover">
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Email Us</h4>
+                                <p><a href="mailto:nsbeautycare4@gmail.com">nsbeautycare4@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-card card-hover">
+                            <div class="detail-icon">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Opening Hours</h4>
+                                <p>Monday - Sunday: 12:00 PM - 9:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Google Maps Fluid Width Iframe -->
+                    <div class="map-column reveal">
+                        <div class="map-wrapper">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3889.098180424106!2d77.487284!3d12.901408!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDU0JzA1LjEiTiA3N8KwMjknMTQuMiJF!5e0!3m2!1sen!2sin!4v1781686524364!5m2!1sen!2sin" 
+                                width="100%" 
+                                height="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade" 
+                                title="NS Beauty Care Google Map Location">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <img src="logo.png" alt="NS Beauty Care Logo" class="logo-img">
+                </a>
+                <p class="footer-tagline">Crafting absolute beauty with modern hair techniques and beautiful organic mehendi traditions since 2018.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/918095523887?text=Hello%20NS%20Beauty%20Care!%20%F0%9F%8C%B8%20I%20would%20like%20to%20inquire%20about%20your%20services%20(Makeup%2C%20Mehendi%2C%20Haircutting%2C%20Facials)." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Useful Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#gallery">Our Work</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#booking">Book Online</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h4>Got questions?</h4>
+                <p>Feel free to call us or drop a message on WhatsApp. We are always happy to help with price queries or slot availability!</p>
+                <a href="tel:8095523887" class="btn btn-primary footer-cta-btn">
+                    <i class="fa-solid fa-phone"></i> Call: +91 80955 23887
+                </a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 NS Beauty Care. All Rights Reserved.</p>
+                <p>Designed with <i class="fa-solid fa-heart gold-text"></i> for NS Beauty Care.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Persistent Floating WhatsApp Widget -->
+    <div class="floating-whatsapp-widget" id="whatsapp-widget">
+        <a href="https://wa.me/918095523887?text=Hello%20NS%20Beauty%20Care!%20%F0%9F%8C%B8%20I%20would%20like%20to%20inquire%20about%20your%20services%20(Makeup%2C%20Mehendi%2C%20Haircutting%2C%20Facials)." target="_blank" rel="noopener noreferrer" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+            <span class="whatsapp-tooltip">Chat with us!</span>
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous Image">&#10094;</button>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next Image">&#10095;</button>
+        <div class="lightbox-content">
+            <img src="" alt="Zoomed view of work" id="lightbox-image">
+            <div class="lightbox-caption" id="lightbox-caption">Salon Masterpiece</div>
+        </div>
+    </div>
+
+    <!-- Main JavaScript Code -->
+    <script src="script.js"></script>
+</body>
+</html>
